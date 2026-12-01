@@ -18,40 +18,40 @@
                 <div class="footer__col">
                     <h3 class="footer__title">Обучение</h3>
                     <ul class="footer__list">
-                        <li class="footer__item"><a href="/courses/" class="footer__link">Каталог курсов</a></li>
-                        <li class="footer__item"><a href="/my-courses/" class="footer__link">Мои курсы</a></li>
-                        <li class="footer__item"><a href="/favorites/" class="footer__link">Избранное</a></li>
-                        <li class="footer__item"><a href="/certificates/" class="footer__link">Сертификаты</a></li>
+                        <li class="footer__item"><a href="/education/courses/" class="footer__link">Каталог курсов</a></li>
+                        <li class="footer__item"><a href="/education/my-courses/" class="footer__link">Мои курсы</a></li>
+                        <li class="footer__item"><a href="/education/favorites/" class="footer__link">Избранное</a></li>
+                        <li class="footer__item"><a href="/education/certificates/" class="footer__link">Сертификаты</a></li>
                     </ul>
                 </div>
 
                 <div class="footer__col">
                     <h3 class="footer__title">Сообщество</h3>
                     <ul class="footer__list">
-                        <li class="footer__item"><a href="/reviews/" class="footer__link">Отзывы о курсах</a></li>
-                        <li class="footer__item"><a href="/authors/" class="footer__link">Авторы курсов</a></li>
-                        <li class="footer__item"><a href="/rating/" class="footer__link">Рейтинг учеников</a></li>
-                        <li class="footer__item"><a href="/comments/" class="footer__link">Обсуждения</a></li>
+                        <li class="footer__item"><a href="/community/reviews/" class="footer__link">Отзывы о курсах</a></li>
+                        <li class="footer__item"><a href="/community/authors/" class="footer__link">Авторы курсов</a></li>
+                        <li class="footer__item"><a href="/community/rating/" class="footer__link">Рейтинг учеников</a></li>
+                        <li class="footer__item"><a href="/community/comments/" class="footer__link">Обсуждения</a></li>
                     </ul>
                 </div>
 
                 <div class="footer__col">
                     <h3 class="footer__title">Помощь</h3>
                     <ul class="footer__list">
-                        <li class="footer__item"><a href="/about/" class="footer__link">О платформе</a></li>
-                        <li class="footer__item"><a href="/support/" class="footer__link">Поддержка</a></li>
-                        <li class="footer__item"><a href="/faq/" class="footer__link">Вопросы и ответы</a></li>
-                        <li class="footer__item"><a href="/contacts/" class="footer__link">Контакты</a></li>
+                        <li class="footer__item"><a href="/help/about/" class="footer__link">О платформе</a></li>
+                        <li class="footer__item"><a href="/help/support/" class="footer__link">Поддержка</a></li>
+                        <li class="footer__item"><a href="/help/faq/" class="footer__link">Вопросы и ответы</a></li>
+                        <li class="footer__item"><a href="/help/contacts/" class="footer__link">Контакты</a></li>
                     </ul>
                 </div>
 
                 <div class="footer__col">
                     <h3 class="footer__title">Документы</h3>
                     <ul class="footer__list">
-                        <li class="footer__item"><a href="/terms/" class="footer__link">Пользовательское соглашение</a></li>
-                        <li class="footer__item"><a href="/privacy/" class="footer__link">Политика конфиденциальности</a></li>
-                        <li class="footer__item"><a href="/offer/" class="footer__link">Публичная оферта</a></li>
-                        <li class="footer__item"><a href="/cookies/" class="footer__link">Cookie</a></li>
+                        <li class="footer__item"><a href="/documents/terms/" class="footer__link">Пользовательское соглашение</a></li>
+                        <li class="footer__item"><a href="/documents/privacy/" class="footer__link">Политика конфиденциальности</a></li>
+                        <li class="footer__item"><a href="/documents/offer/" class="footer__link">Публичная оферта</a></li>
+                        <li class="footer__item"><a href="/documents/cookies/" class="footer__link">Cookie</a></li>
                     </ul>
                 </div>
 

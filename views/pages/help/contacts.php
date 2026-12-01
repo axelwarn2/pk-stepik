@@ -1,5 +1,5 @@
 <?php
-require_once dirname(__DIR__) . '/header.php';
+require_once dirname(dirname(__DIR__)) . '/header.php';
 
 $APPLICATION->SetTitle('Контакты');
 ?>
@@ -108,11 +108,11 @@ $APPLICATION->SetTitle('Контакты');
         <p class="contacts-cta__text">Загляните в раздел «Вопросы и ответы» или напишите в поддержку.</p>
 
         <div class="contacts-cta__actions">
-            <a href="/support/" class="contacts-cta__btn">Перейти в поддержку</a>
-            <a href="/faq/" class="contacts-cta__btn contacts-cta__btn--ghost">Вопросы и ответы</a>
+            <a href="/help/support/" class="contacts-cta__btn">Перейти в поддержку</a>
+            <a href="/help/faq/" class="contacts-cta__btn contacts-cta__btn--ghost">Вопросы и ответы</a>
         </div>
     </div>
 </section>
 
 <?php
-require_once dirname(__DIR__) . '/footer.php';
+require_once dirname(dirname(__DIR__)) . '/footer.php';

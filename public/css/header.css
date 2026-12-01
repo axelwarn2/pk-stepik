@@ -493,6 +493,7 @@ body.is-menu-open {
 }
 
 .main__title {
+    padding-bottom: 14px;
     font-size: var(--fs-3xl);
 }
 

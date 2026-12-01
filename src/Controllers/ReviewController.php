@@ -8,7 +8,7 @@ class ReviewController
 {
     public function index(): void
     {
-        $view = new View(dirname(__DIR__, 2) . '/views/pages');
+        $view = new View(dirname(__DIR__, 2) . '/views/pages/community');
         echo $view->render('reviews');
     }
 }

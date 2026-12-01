@@ -1,5 +1,5 @@
 <?php
-require_once dirname(__DIR__) . '/header.php';
+require_once dirname(dirname(__DIR__)) . '/header.php';
 
 $APPLICATION->SetTitle('Пользовательское соглашение');
 ?>
@@ -153,4 +153,4 @@ $APPLICATION->SetTitle('Пользовательское соглашение');
 </section>
 
 <?php
-require_once dirname(__DIR__) . '/footer.php';
+require_once dirname(dirname(__DIR__)) . '/footer.php';

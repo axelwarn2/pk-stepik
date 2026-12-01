@@ -1,5 +1,5 @@
 <?php
-require_once dirname(__DIR__) . '/header.php';
+require_once dirname(dirname(__DIR__)) . '/header.php';
 
 $APPLICATION->SetTitle('Вопросы и ответы');
 ?>
@@ -134,10 +134,10 @@ $APPLICATION->SetTitle('Вопросы и ответы');
     <div class="faq-cta">
         <h2 class="faq-cta__title">Не нашли ответ?</h2>
         <p class="faq-cta__text">Напишите нам — специалисты поддержки помогут разобраться.</p>
-        <a href="/support/" class="faq-cta__btn">Перейти в поддержку</a>
+        <a href="/help/support/" class="faq-cta__btn">Перейти в поддержку</a>
     </div>
 
 </section>
 
 <?php
-require_once dirname(__DIR__) . '/footer.php';
+require_once dirname(dirname(__DIR__)) . '/footer.php';

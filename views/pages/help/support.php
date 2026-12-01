@@ -1,5 +1,5 @@
 <?php
-require_once dirname(__DIR__) . '/header.php';
+require_once dirname(dirname(__DIR__)) . '/header.php';
 
 $APPLICATION->SetTitle('Поддержка');
 ?>
@@ -43,7 +43,7 @@ $APPLICATION->SetTitle('Поддержка');
             </div>
             <h3 class="support-channel__title">База знаний</h3>
             <p class="support-channel__text">Готовые ответы на частые вопросы по платформе.</p>
-            <a href="/faq/" class="support-channel__link">Перейти в раздел</a>
+            <a href="/help/faq/" class="support-channel__link">Перейти в раздел</a>
         </article>
     </div>
 </section>
@@ -93,4 +93,4 @@ $APPLICATION->SetTitle('Поддержка');
 </section>
 
 <?php
-require_once dirname(__DIR__) . '/footer.php';
+require_once dirname(dirname(__DIR__)) . '/footer.php';

@@ -32,16 +32,16 @@ $currentUser = [
         <nav class="header__nav nav">
             <ul class="nav__list">
                 <li class="nav__item">
-                    <a href="/courses/" class="nav__link">Каталог курсов</a>
+                    <a href="/education/courses/" class="nav__link">Каталог курсов</a>
                 </li>
                 <li class="nav__item">
-                    <a href="/my-courses/" class="nav__link">Мои курсы</a>
+                    <a href="/education/my-courses/" class="nav__link">Мои курсы</a>
                 </li>
                 <li class="nav__item">
-                    <a href="/favorites/" class="nav__link">Избранное</a>
+                    <a href="/education/favorites/" class="nav__link">Избранное</a>
                 </li>
                 <li class="nav__item">
-                    <a href="/archive/" class="nav__link">Архив</a>
+                    <a href="/education/archive/" class="nav__link">Архив</a>
                 </li>
             </ul>
         </nav>
@@ -156,10 +156,10 @@ $currentUser = [
 
         <nav class="mobile-menu__nav nav nav--vertical">
             <ul class="nav__list">
-                <li class="nav__item"><a href="/courses/" class="nav__link">Каталог курсов</a></li>
-                <li class="nav__item"><a href="/my-courses/" class="nav__link">Мои курсы</a></li>
-                <li class="nav__item"><a href="/favorites/" class="nav__link">Избранное</a></li>
-                <li class="nav__item"><a href="/archive/" class="nav__link">Архив</a></li>
+                <li class="nav__item"><a href="/education/courses/" class="nav__link">Каталог курсов</a></li>
+                <li class="nav__item"><a href="/education/my-courses/" class="nav__link">Мои курсы</a></li>
+                <li class="nav__item"><a href="/education/favorites/" class="nav__link">Избранное</a></li>
+                <li class="nav__item"><a href="/education/archive/" class="nav__link">Архив</a></li>
             </ul>
         </nav>
 
@@ -177,10 +177,10 @@ $currentUser = [
 
                 <ul class="user-menu__list">
                     <li><a href="/profile/" class="user-menu__link">Профиль</a></li>
-                    <li><a href="/certificates/" class="user-menu__link">Сертификаты</a></li>
-                    <li><a href="/reviews/" class="user-menu__link">Отзывы</a></li>
-                    <li><a href="/settings/" class="user-menu__link">Настройки</a></li>
-                    <li><a href="/logout/" class="user-menu__link user-menu__link--danger">Выйти</a></li>
+                    <li><a href="/profile//certificates/" class="user-menu__link">Сертификаты</a></li>
+                    <li><a href="/profile//reviews/" class="user-menu__link">Отзывы</a></li>
+                    <li><a href="/profile/settings/" class="user-menu__link">Настройки</a></li>
+                    <li><a href="/profile/logout/" class="user-menu__link user-menu__link--danger">Выйти</a></li>
                 </ul>
             </div>
         <?php else: ?>

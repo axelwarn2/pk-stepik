@@ -1,5 +1,5 @@
 <?php
-require_once dirname(__DIR__) . '/header.php';
+require_once dirname(dirname(__DIR__)) . '/header.php';
 
 $APPLICATION->SetTitle('Публичная оферта');
 ?>
@@ -146,4 +146,4 @@ $APPLICATION->SetTitle('Публичная оферта');
 </section>
 
 <?php
-require_once dirname(__DIR__) . '/footer.php';
+require_once dirname(dirname(__DIR__)) . '/footer.php';
