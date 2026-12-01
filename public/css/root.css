@@ -1,0 +1,74 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+h1, h2, h3, h4, h5, h6, p {
+    margin: 0;
+}
+
+:root {
+    /* ===== Базовые цвета ===== */
+    --color-black: #000000;
+    --color-white: #FFFFFF;
+    --color-tiffany: #0ABAB5;
+    --color-dark-gray: #303030;
+
+    /* ===== Тёмная тема: фоны ===== */
+    --color-bg: #121212;
+    --color-bg-soft: #1A1A1A;
+    --color-bg-elevated: #232323;
+    --color-bg-hover: #2A2A2A;
+
+    /* ===== Тёмная тема: границы ===== */
+    --color-border: #2E2E2E;
+    --color-border-strong: #3D3D3D;
+
+    /* ===== Текст ===== */
+    --color-text: #EDEDED;
+    --color-text-muted: #A0A0A0;
+    --color-text-dim: #6E6E6E;
+
+    /* ===== Акцент (tiffany) ===== */
+    --color-accent: var(--color-tiffany);
+    --color-accent-hover: #09A39E;
+    --color-accent-soft: rgba(10, 186, 181, 0.12);
+    --color-accent-border: rgba(10, 186, 181, 0.4);
+    --color-on-accent: #06211F;
+
+    /* ===== Размеры шрифтов ===== */
+    --fs-2xs: 10px;
+    --fs-xs:  12px;
+    --fs-sm:  14px;
+    --fs-md:  16px;
+    --fs-lg:  18px;
+    --fs-xl:  20px;
+    --fs-2xl: 24px;
+    --fs-3xl: 30px;
+    --fs-4xl: 36px;
+    --fs-5xl: 48px;
+    --fs-6xl: 60px;
+
+    --lh-tight: 1.2;
+    --lh-normal: 1.5;
+    --lh-relaxed: 1.7;
+
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+
+    --font-main: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
