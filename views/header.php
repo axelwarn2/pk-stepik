@@ -31,21 +31,21 @@ $currentUser = [
         <nav class="header__nav nav">
             <ul class="nav__list">
                 <li class="nav__item">
-                    <a href="/courses" class="nav__link">Каталог курсов</a>
+                    <a href="/courses/" class="nav__link">Каталог курсов</a>
                 </li>
                 <li class="nav__item">
-                    <a href="/my-courses" class="nav__link">Мои курсы</a>
+                    <a href="/my-courses/" class="nav__link">Мои курсы</a>
                 </li>
                 <li class="nav__item">
-                    <a href="/favorites" class="nav__link">Избранное</a>
+                    <a href="/favorites/" class="nav__link">Избранное</a>
                 </li>
                 <li class="nav__item">
-                    <a href="/archive" class="nav__link">Архив</a>
+                    <a href="/archive/" class="nav__link">Архив</a>
                 </li>
             </ul>
         </nav>
 
-        <form class="header__search search" role="search" action="/search" method="get">
+        <form class="header__search search" role="search" action="/search/" method="get">
             <label class="search__label">
                 <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M10 4a6 6 0 1 0 3.9 10.6l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/>
@@ -94,11 +94,11 @@ $currentUser = [
                         </div>
 
                         <ul class="user-menu__list" role="none">
-                            <li role="none"><a href="/profile" class="user-menu__link" role="menuitem">Профиль</a></li>
-                            <li role="none"><a href="/certificates" class="user-menu__link" role="menuitem">Сертификаты</a></li>
-                            <li role="none"><a href="/reviews" class="user-menu__link" role="menuitem">Отзывы</a></li>
-                            <li role="none"><a href="/settings" class="user-menu__link" role="menuitem">Настройки</a></li>
-                            <li role="none"><a href="/logout" class="user-menu__link user-menu__link--danger" role="menuitem">Выйти</a></li>
+                            <li role="none"><a href="/profile/" class="user-menu__link" role="menuitem">Профиль</a></li>
+                            <li role="none"><a href="/certificates/" class="user-menu__link" role="menuitem">Сертификаты</a></li>
+                            <li role="none"><a href="/reviews/" class="user-menu__link" role="menuitem">Отзывы</a></li>
+                            <li role="none"><a href="/settings/" class="user-menu__link" role="menuitem">Настройки</a></li>
+                            <li role="none"><a href="/logout/" class="user-menu__link user-menu__link--danger" role="menuitem">Выйти</a></li>
                         </ul>
                     </div>
                 </div>
@@ -144,7 +144,7 @@ $currentUser = [
             </button>
         </div>
 
-        <form class="mobile-menu__search search" role="search" action="/search" method="get">
+        <form class="mobile-menu__search search" role="search" action="/search/" method="get">
             <label class="search__label">
                 <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M10 4a6 6 0 1 0 3.9 10.6l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/>
@@ -155,10 +155,10 @@ $currentUser = [
 
         <nav class="mobile-menu__nav nav nav--vertical">
             <ul class="nav__list">
-                <li class="nav__item"><a href="/courses" class="nav__link">Каталог курсов</a></li>
-                <li class="nav__item"><a href="/my-courses" class="nav__link">Мои курсы</a></li>
-                <li class="nav__item"><a href="/favorites" class="nav__link">Избранное</a></li>
-                <li class="nav__item"><a href="/archive" class="nav__link">Архив</a></li>
+                <li class="nav__item"><a href="/courses/" class="nav__link">Каталог курсов</a></li>
+                <li class="nav__item"><a href="/my-courses/" class="nav__link">Мои курсы</a></li>
+                <li class="nav__item"><a href="/favorites/" class="nav__link">Избранное</a></li>
+                <li class="nav__item"><a href="/archive/" class="nav__link">Архив</a></li>
             </ul>
         </nav>
 
@@ -175,11 +175,11 @@ $currentUser = [
                 </div>
 
                 <ul class="user-menu__list">
-                    <li><a href="/profile" class="user-menu__link">Профиль</a></li>
-                    <li><a href="/certificates" class="user-menu__link">Сертификаты</a></li>
-                    <li><a href="/reviews" class="user-menu__link">Отзывы</a></li>
-                    <li><a href="/settings" class="user-menu__link">Настройки</a></li>
-                    <li><a href="/logout" class="user-menu__link user-menu__link--danger">Выйти</a></li>
+                    <li><a href="/profile/" class="user-menu__link">Профиль</a></li>
+                    <li><a href="/certificates/" class="user-menu__link">Сертификаты</a></li>
+                    <li><a href="/reviews/" class="user-menu__link">Отзывы</a></li>
+                    <li><a href="/settings/" class="user-menu__link">Настройки</a></li>
+                    <li><a href="/logout/" class="user-menu__link user-menu__link--danger">Выйти</a></li>
                 </ul>
             </div>
         <?php else: ?>
