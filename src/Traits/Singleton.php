@@ -6,9 +6,9 @@ trait Singleton
 {
     public static array $instances = [];
 
-    private function __construct() {}
-    private function __wakeup() {}
-    private function __clone() {}
+    public function __construct() {}
+    public function __wakeup() {}
+    public function __clone() {}
 
     public static function getInstance()
     {

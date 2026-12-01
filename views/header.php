@@ -14,10 +14,10 @@ $currentUser = [
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= $APPLICATION->ShowTitle(); ?></title>
-    <?= $APPLICATION->addCss('/css/root.css'); ?>
-    <?= $APPLICATION->addCss('/css/header.css'); ?>
-    <?= $APPLICATION->addCss('/css/footer.css'); ?>
+    <title><?php $APPLICATION->ShowTitle(); ?></title>
+    <?php $APPLICATION->addCss('/css/root.css'); ?>
+    <?php $APPLICATION->addCss('/css/header.css'); ?>
+    <?php $APPLICATION->addCss('/css/footer.css'); ?>
 </head>
 <body>
 
@@ -193,5 +193,5 @@ $currentUser = [
 
 <main class="main">
     <h1 class="main__title">
-        <?= $APPLICATION->ShowTitle(); ?>
+        <?php $APPLICATION->ShowTitle(); ?>
     </h1>

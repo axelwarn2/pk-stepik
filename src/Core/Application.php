@@ -72,7 +72,7 @@ class Application
     {
         $this->startBuffer();
 
-        $uniplaceholderqueIdJsPath = 'APP_JS' . count($this->jsPaths) . '_PLACEHOLDER';
+        $placeholder = 'APP_JS' . count($this->jsPaths) . '_PLACEHOLDER';
         $this->jsPaths[$placeholder] = $jsPath;
 
         echo "<!--{$placeholder}-->";
