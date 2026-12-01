@@ -193,6 +193,8 @@ $currentUser = [
 </div>
 
 <main class="main">
+    <?php if (!isset($hiddenMainTitle) || !$hiddenMainTitle): ?>
     <h1 class="main__title">
         <?php $APPLICATION->ShowTitle(); ?>
     </h1>
+    <?php endif; ?>
