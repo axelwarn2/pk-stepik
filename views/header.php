@@ -17,10 +17,11 @@ $currentUser = [
     <title><?php $APPLICATION->ShowTitle(); ?></title>
     <?php $APPLICATION->addCss('/css/root.css'); ?>
     <?php $APPLICATION->addCss('/css/header.css'); ?>
+    <?php $APPLICATION->addCss('/css/pages.css'); ?>
     <?php $APPLICATION->addCss('/css/footer.css'); ?>
 </head>
-<body>
 
+<body>
 <header class="header">
     <div class="header__inner">
         <a href="/" class="header__logo">

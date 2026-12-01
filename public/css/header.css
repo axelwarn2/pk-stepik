@@ -489,6 +489,7 @@ body.is-menu-open {
     margin: 0 auto;
     padding: 48px 24px;
     max-width: 1440px;
+    flex: 1;
 }
 
 .main__title {

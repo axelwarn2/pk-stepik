@@ -3,8 +3,10 @@
 use Bramus\Router\Router;
 
 return static function (Router $router): void {
+    // Главная
     $router->get('/', 'App\Controllers\HomeController@index');
 
+    // Шапка
     $router->get('/courses/', 'App\Controllers\CourseController@index');
     $router->get('/my-courses/', 'App\Controllers\MyCoursesController@index');
     $router->get('/favorites/', 'App\Controllers\FavoriteController@index');
@@ -33,6 +35,6 @@ return static function (Router $router): void {
 
     $router->set404(function () {
         http_response_code(404);
-        echo 'Страница не найдена';
+        echo (new \App\Core\View(dirname(__DIR__) . '/views'))->render('404');
     });
 };
