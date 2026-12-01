@@ -14,6 +14,7 @@ $currentUser = [
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/images/favicon.ico" sizes="any">
     <title><?php $APPLICATION->ShowTitle(); ?></title>
     <?php $APPLICATION->addCss('/css/root.css'); ?>
     <?php $APPLICATION->addCss('/css/header.css'); ?>
